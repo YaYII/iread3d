@@ -1,0 +1,31 @@
+# 渲染中间产物（只排除渲染目录，不全库排除 *.png，避免误伤文档截图）
+out/
+film/audit/
+film/frames/
+film/s*/
+film_test/
+renders/
+assets/renders/
+
+# 渲染序列 / 成片在渲染目录内的兜底（如需放宽，删掉下面几行）
+film/**/*.png
+film/**/*.mp4
+out/**/*.png
+out/**/*.mp4
+assets/renders/**/*.png
+
+# Blender 备份 / 临时文件
+*.blend1
+*.blend2
+*.blend@
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 系统 / 编辑器
+.DS_Store
+.idea/
+.vscode/
+*.swp
